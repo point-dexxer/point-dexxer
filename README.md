@@ -25,4 +25,6 @@
   <img src="https://www.gitskins.com/api/section/aqua-log?username=point-dexxer&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
 </picture>
 
+<p align="center">
 <a href="https://github.com/point-dexxer">GitHub</a>
+</p>
