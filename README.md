@@ -3,7 +3,7 @@
   <img src="https://www.gitskins.com/api/section/aqua-tank?username=point-dexxer&mode=dark&v=2026-11-11" width="100%" alt="Arpan Maity's repositories as an aquarium" />
 </picture></a>
 
-<sub>Every fish is a repository!</sub>
+<div><sub>Every fish is a repository!</sub></div>
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-about?username=point-dexxer&mode=light&v=2026-11-11" />
